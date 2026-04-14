@@ -29,6 +29,14 @@ A Java Swing based custom physics engine that simulates a large number of partic
 * Run the command **java -jar PhysicsEngine_ParticleFluids.jar** Making sure you have the latest JVM installed on your machine :)
 * Play the project :D
 
+## Instructions
+
+* Resetting the simulation spawns the set amount of particles back at the top left corner
+* Use the text field to enter a particle amount between 1 - 7000
+* Then press the reset button for it to take effect
+* At any time, you can hold left mouse button to create the artificial force originating at your mouse position
+
+
 ## Why I Made It?
 
 I combined my love for physics and programming and created this :) I have many more physics based projects planned 
